@@ -17,3 +17,13 @@ npm install
 npm run dev    # http://localhost:3000
 npm run build
 ```
+
+## Deploy (GitHub Pages)
+
+Repo: https://github.com/tagihanmu/khariszone-ai-animation
+Live: https://tagihanmu.github.io/khariszone-ai-animation/
+
+```bash
+STATIC_EXPORT=1 npm run build
+# push isi out/ ke branch gh-pages (Pages serve dari gh-pages /)
+```
