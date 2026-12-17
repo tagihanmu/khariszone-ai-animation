@@ -94,7 +94,7 @@ function LinkButton({
 
 function Nav() {
   return (
-    <header className="fixed inset-x-0 top-3 z-50 px-3 sm:px-6">
+    <header className="absolute inset-x-0 top-3 z-50 px-3 sm:px-6">
       <div
         className={`${CONTAINER} flex items-center justify-between gap-3 rounded-full py-2 pl-5 pr-2`}
         style={{

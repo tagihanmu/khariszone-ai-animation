@@ -448,14 +448,7 @@ export function Logo({
         fontWeight: 900,
       }}
     >
-      khariszone
-      <span
-        className="ml-[0.06em] inline-block h-[0.24em] w-[0.24em] rounded-full"
-        style={{
-          background: COLOR.orange,
-          boxShadow: `0 0 0 0.04em ${light ? "#fff" : INK}`,
-        }}
-      />
+      <span className="whitespace-nowrap">khariszone</span>
     </span>
   );
 }
