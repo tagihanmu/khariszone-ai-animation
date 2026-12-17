@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/2rpwxps87d-w1.css","style"]
+:HL["/khariszone-ai-animation/_next/static/chunks/2zx9j73jbeg7c.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"ewzKAJ_a0ELSDVnkOZK0p","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"4sMFJOshjMU4RgJno8Za1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
